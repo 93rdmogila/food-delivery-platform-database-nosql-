@@ -1,0 +1,11 @@
+{
+  "_id": { "$oid": "676d40000000000000000001" },
+  "fullName": "Timur Sadykov",
+  "phone": "+77075550144",
+  "email": "timur.courier@example.kz",
+  "auth": { "passwordHash": "$2b$10$examplehashforcourier0001", "isVerified": true },
+  "vehicleType": "bike",
+  "shiftStatus": "idle",
+  "currentZone": "Esil",
+  "ratingAvg": 4.9
+}

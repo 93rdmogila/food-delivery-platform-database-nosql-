@@ -1,0 +1,13 @@
+{
+  "_id": { "$oid": "676d10000000000000000001" },
+  "name": "Astana Ramen & Wok",
+  "categoryType": "restaurant",
+  "city": "Astana",
+  "zones": ["Esil", "Nura"],
+  "deliveryModes": ["delivery", "pickup", "scheduled"],
+  "ratingSummary": { "avg": 4.7, "count": 318 },
+  "isActive": true,
+  "contactEmail": "ops@astanaramen.kz",
+  "auth": { "passwordHash": "$2b$10$examplehashforpartner000001", "isVerified": true },
+  "updatedAt": { "$date": "2026-12-20T10:00:00Z" }
+}
