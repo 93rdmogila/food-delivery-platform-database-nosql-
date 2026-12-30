@@ -1,0 +1,7 @@
+{
+  "name": "food-delivery-app",
+  "private": true,
+  "dependencies": {
+    "mongodb": "^7.10.1"
+  }
+}
