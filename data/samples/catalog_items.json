@@ -1,13 +1,9 @@
 {
-  "_id": { "$oid": "676d20000000000000000001" },
+  "_id": {"$oid": "676d20000000000000000001"},
   "partner": {
-    "_id": { "$oid": "676d10000000000000000001" },
-    "name": "Astana Ramen & Wok",
-    "categoryType": "restaurant"
+    "_id": {"$oid": "676d10000000000000000001"}, "name": "Astana Ramen & Wok",
+    "categoryType": "restaurant", "city": "Astana"
   },
-  "title": "Spicy Tonkotsu Ramen",
-  "price": 3400,
-  "currency": "KZT",
-  "isAvailable": true,
-  "attributes": { "spiceLevel": 2, "kcal": 780, "weightGrams": 450 }
+  "title": "Spicy Tonkotsu Ramen", "price": 3400, "currency": "KZT", "isAvailable": true,
+  "attributes": {"spiceLevel": 2, "kcal": 780, "weightGrams": 450}
 }

@@ -1,18 +1,13 @@
 {
-  "_id": { "$oid": "676d30000000000000000001" },
-  "fullName": "Dias Nurpeisov",
-  "phone": "+77015550192",
+  "_id": {"$oid": "676d30000000000000000001"}, "fullName": "Dias Nurpeisov", "phone": "+77015550192",
   "email": "dias.nurpeisov@example.kz",
-  "auth": { "passwordHash": "$2b$10$examplehashforcustomer0001", "isVerified": true },
+  "auth": {"passwordHash": "$2b$10$examplehashforcustomer0001", "isVerified": true},
   "defaultDeliveryMode": "delivery",
   "addresses": [
     {
-      "label": "Home",
-      "city": "Astana",
-      "street": "Mangilik El 24, apt 112",
-      "lat": 51.1282,
+      "label": "Home", "city": "Astana", "street": "Mangilik El 24, apt 112", "lat": 51.1282,
       "lng": 71.4304
     }
   ],
-  "createdAt": { "$date": "2026-09-10T08:15:00Z" }
+  "createdAt": {"$date": "2026-09-10T08:15:00Z"}
 }

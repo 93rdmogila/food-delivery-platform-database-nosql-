@@ -1,34 +1,33 @@
 {
-  "_id": { "$oid": "676d50000000000000000001" },
-  "customerId": { "$oid": "676d30000000000000000001" },
-  "courierId": { "$oid": "676d40000000000000000001" },
+  "_id": {"$oid": "676d50000000000000000001"}, "customerId": {"$oid": "676d30000000000000000001"},
+  "courierId": {"$oid": "676d40000000000000000001"},
   "partner": {
-    "_id": { "$oid": "676d10000000000000000001" },
-    "name": "Astana Ramen & Wok",
-    "categoryType": "restaurant"
+    "_id": {"$oid": "676d10000000000000000001"}, "name": "Astana Ramen & Wok",
+    "categoryType": "restaurant",
+    "address": {"street": "Kabanbay Batyr 15", "lat": 51.1251, "lng": 71.4272}
   },
   "deliveryMode": "delivery",
+  "deliveryAddress": {
+    "label": "Home", "city": "Astana", "street": "Mangilik El 24, apt 112", "lat": 51.1282,
+    "lng": 71.4304
+  },
   "deliverySlot": {
-    "type": "express",
-    "startAt": { "$date": "2026-12-26T14:30:00Z" },
-    "endAt": { "$date": "2026-12-26T15:05:00Z" },
-    "weatherFactor": 1.25,
-    "etaMinutes": 32
+    "type": "express", "startAt": {"$date": "2026-12-26T14:30:00Z"},
+    "endAt": {"$date": "2026-12-26T15:05:00Z"}, "weatherFactor": 1.25, "etaMinutes": 32
   },
   "items": [
     {
-      "itemId": { "$oid": "676d20000000000000000001" },
-      "title": "Spicy Tonkotsu Ramen",
-      "price": 3400,
-      "qty": 1,
-      "attributesSnapshot": { "spiceLevel": 2, "weightGrams": 450 }
+      "itemId": {"$oid": "676d20000000000000000001"}, "title": "Spicy Tonkotsu Ramen", "price": 3400,
+      "qty": 1, "attributesSnapshot": {"spiceLevel": 2, "weightGrams": 450}
     }
   ],
-  "totalAmount": 3400,
-  "status": "courier_assigned",
+  "totalAmount": 3400, "status": "courier_assigned",
   "statusHistory": [
-    { "status": "created", "at": { "$date": "2026-12-26T14:25:00Z" } },
-    { "status": "courier_assigned", "at": { "$date": "2026-12-26T14:27:00Z" } }
+    {"status": "created", "at": {"$date": "2026-12-26T14:25:00Z"}},
+    {"status": "accepted", "at": {"$date": "2026-12-26T14:26:00Z"}},
+    {"status": "preparing", "at": {"$date": "2026-12-26T14:27:00Z"}},
+    {"status": "ready", "at": {"$date": "2026-12-26T14:42:00Z"}},
+    {"status": "courier_assigned", "at": {"$date": "2026-12-26T14:43:00Z"}}
   ],
-  "createdAt": { "$date": "2026-12-26T14:25:00Z" }
+  "createdAt": {"$date": "2026-12-26T14:25:00Z"}
 }
